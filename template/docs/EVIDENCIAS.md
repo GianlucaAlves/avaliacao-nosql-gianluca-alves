@@ -61,3 +61,7 @@ mongorestore --config "$env:RESTORE_CONFIG" --uri "$env:MONGODB_RESTORE_URI" --a
 ```
 
 Sem novas escritas durante o dump. Origem e destino distintos, ambos de teste. Conferidos 17 produtos e 4 categorias, documentos completos idênticos e índices preservados. Os comandos encerraram com código 0. Senhas ficaram em arquivos locais externos ao repositório; dump não incluído. Logs e SHA-256 em evidencias/banco.json. Detalhes para repetir em ROTEIRO-ADMINISTRACAO.md.
+
+## Coleção Postman
+
+A coleção COLECAO-POSTMAN.json contém 20 requisições em ordem, incluindo CRUD, filtros, paginação, relatório e casos inválidos. Foi executada com o Newman, executor da coleção Postman: 20 requisições e 27 verificações aprovadas, sem falhas. O registro dessa execução complementar está em evidencias/postman-execucao.json. A coleção cria e desativa seu próprio produto de demonstração; os registros anteriores de explain e restauração correspondem à primeira execução, antes deste teste complementar.

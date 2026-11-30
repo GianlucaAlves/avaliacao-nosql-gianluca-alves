@@ -37,3 +37,5 @@ O segundo comando faz requisições HTTP reais, cria um produto de teste, altera
 - [Resultados HTTP](template/docs/evidencias/http.json) e [verificação do banco](template/docs/evidencias/banco.json).
 
 A aplicação usa o campo `estoque`, conforme o PDF e o template; ele representa a quantidade em estoque do roteiro impresso. O DELETE desativa o produto e mantém seu histórico. Não há arquivo `.env`, senha ou dump no repositório.
+
+A [coleção Postman](template/docs/COLECAO-POSTMAN.json) pode ser importada e executada na ordem indicada. A validação com Newman passou nas 20 requisições e 27 verificações; [resultados da coleção](template/docs/evidencias/postman-execucao.json). Use apenas a base de demonstração.
