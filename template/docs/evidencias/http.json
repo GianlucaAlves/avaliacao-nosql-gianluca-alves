@@ -1,0 +1,3119 @@
+{
+  "executadoEm": "2026-11-30T23:21:02.738Z",
+  "baseUrl": "http://127.0.0.1:3000",
+  "requisicoes": 61,
+  "aprovado": true,
+  "relatorioInicial": [
+    {
+      "quantidadeProdutos": 3,
+      "totalUnidades": 16,
+      "categoriaId": "6b0e04c122f8768c6aba55ee",
+      "categoria": "Informática",
+      "valorTotal": 66500
+    },
+    {
+      "quantidadeProdutos": 3,
+      "totalUnidades": 91,
+      "categoriaId": "6b0e04c122f8768c6aba55f1",
+      "categoria": "Armazenamento",
+      "valorTotal": 18380
+    },
+    {
+      "quantidadeProdutos": 3,
+      "totalUnidades": 62,
+      "categoriaId": "6b0e04c122f8768c6aba55ef",
+      "categoria": "Periféricos",
+      "valorTotal": 14959
+    },
+    {
+      "quantidadeProdutos": 3,
+      "totalUnidades": 46,
+      "categoriaId": "6b0e04c122f8768c6aba55f0",
+      "categoria": "Áudio",
+      "valorTotal": 6947.5
+    }
+  ],
+  "registros": [
+    {
+      "teste": "Conexão com MongoDB",
+      "method": "GET",
+      "path": "/api/health",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "status": "ok",
+        "database": true
+      }
+    },
+    {
+      "teste": "Lista inicial completa",
+      "method": "GET",
+      "path": "/api/products?limit=50",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "items": [
+          {
+            "_id": "6b0e04c122f8768c6aba5603",
+            "nome": "Cartão de Memória 128GB",
+            "descricao": "Cartão microSD",
+            "preco": 95,
+            "estoque": 0,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "memoria",
+              "microsd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5602",
+            "nome": "HD Externo 2TB",
+            "descricao": "Disco externo portátil",
+            "preco": 480,
+            "estoque": 11,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "hd",
+              "externo"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5601",
+            "nome": "Pen Drive 64GB",
+            "descricao": "Armazenamento USB",
+            "preco": 45,
+            "estoque": 60,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5600",
+            "nome": "SSD 1TB",
+            "descricao": "Unidade de estado sólido",
+            "preco": 520,
+            "estoque": 20,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "ssd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55ff",
+            "nome": "Microfone USB",
+            "descricao": "Microfone para gravação",
+            "preco": 350,
+            "estoque": 6,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "microfone",
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fe",
+            "nome": "Fone Intra-auricular",
+            "descricao": "Fone compacto com fio",
+            "preco": 79.9,
+            "estoque": 25,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "fone",
+              "audio"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fd",
+            "nome": "Caixa Bluetooth",
+            "descricao": "Caixa portátil",
+            "preco": 230,
+            "estoque": 9,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "bluetooth"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fc",
+            "nome": "Headset USB",
+            "descricao": "Fone com microfone",
+            "preco": 190,
+            "estoque": 15,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "fone"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fb",
+            "nome": "Webcam HD",
+            "descricao": "Câmera para videoconferência",
+            "preco": 210,
+            "estoque": 0,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "video",
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fa",
+            "nome": "Monitor 24",
+            "descricao": "Monitor Full HD",
+            "preco": 899.9,
+            "estoque": 10,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "monitor",
+              "fullhd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f9",
+            "nome": "Teclado Mecânico",
+            "descricao": "Teclado ABNT2",
+            "preco": 280,
+            "estoque": 12,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "teclado"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f8",
+            "nome": "Mouse Óptico",
+            "descricao": "Mouse USB",
+            "preco": 65,
+            "estoque": 40,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f7",
+            "nome": "Mini PC",
+            "descricao": "Computador compacto",
+            "preco": 1850,
+            "estoque": 7,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador",
+              "compacto"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f6",
+            "nome": "Desktop Gamer",
+            "descricao": "Computador para jogos",
+            "preco": 5800,
+            "estoque": 3,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador",
+              "gamer"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f5",
+            "nome": "Notebook Compacto",
+            "descricao": "Notebook leve",
+            "preco": 3100,
+            "estoque": 5,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f4",
+            "nome": "Notebook Pro",
+            "descricao": "Notebook para trabalho",
+            "preco": 4200,
+            "estoque": 8,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador",
+              "trabalho"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.552Z",
+            "updatedAt": "2026-11-30T23:20:33.552Z"
+          }
+        ],
+        "page": 1,
+        "limit": 50,
+        "total": 16,
+        "totalPages": 1
+      }
+    },
+    {
+      "teste": "Igualdade",
+      "method": "GET",
+      "path": "/api/products?limit=50&ativo=true",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "items": [
+          {
+            "_id": "6b0e04c122f8768c6aba5602",
+            "nome": "HD Externo 2TB",
+            "descricao": "Disco externo portátil",
+            "preco": 480,
+            "estoque": 11,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "hd",
+              "externo"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5601",
+            "nome": "Pen Drive 64GB",
+            "descricao": "Armazenamento USB",
+            "preco": 45,
+            "estoque": 60,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5600",
+            "nome": "SSD 1TB",
+            "descricao": "Unidade de estado sólido",
+            "preco": 520,
+            "estoque": 20,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "ssd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55ff",
+            "nome": "Microfone USB",
+            "descricao": "Microfone para gravação",
+            "preco": 350,
+            "estoque": 6,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "microfone",
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fe",
+            "nome": "Fone Intra-auricular",
+            "descricao": "Fone compacto com fio",
+            "preco": 79.9,
+            "estoque": 25,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "fone",
+              "audio"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fc",
+            "nome": "Headset USB",
+            "descricao": "Fone com microfone",
+            "preco": 190,
+            "estoque": 15,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "fone"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fa",
+            "nome": "Monitor 24",
+            "descricao": "Monitor Full HD",
+            "preco": 899.9,
+            "estoque": 10,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "monitor",
+              "fullhd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f9",
+            "nome": "Teclado Mecânico",
+            "descricao": "Teclado ABNT2",
+            "preco": 280,
+            "estoque": 12,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "teclado"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f8",
+            "nome": "Mouse Óptico",
+            "descricao": "Mouse USB",
+            "preco": 65,
+            "estoque": 40,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f6",
+            "nome": "Desktop Gamer",
+            "descricao": "Computador para jogos",
+            "preco": 5800,
+            "estoque": 3,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador",
+              "gamer"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f5",
+            "nome": "Notebook Compacto",
+            "descricao": "Notebook leve",
+            "preco": 3100,
+            "estoque": 5,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f4",
+            "nome": "Notebook Pro",
+            "descricao": "Notebook para trabalho",
+            "preco": 4200,
+            "estoque": 8,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador",
+              "trabalho"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.552Z",
+            "updatedAt": "2026-11-30T23:20:33.552Z"
+          }
+        ],
+        "page": 1,
+        "limit": 50,
+        "total": 12,
+        "totalPages": 1
+      }
+    },
+    {
+      "teste": "Comparação",
+      "method": "GET",
+      "path": "/api/products?limit=50&estoqueMax=10",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "items": [
+          {
+            "_id": "6b0e04c122f8768c6aba5603",
+            "nome": "Cartão de Memória 128GB",
+            "descricao": "Cartão microSD",
+            "preco": 95,
+            "estoque": 0,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "memoria",
+              "microsd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55ff",
+            "nome": "Microfone USB",
+            "descricao": "Microfone para gravação",
+            "preco": 350,
+            "estoque": 6,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "microfone",
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fd",
+            "nome": "Caixa Bluetooth",
+            "descricao": "Caixa portátil",
+            "preco": 230,
+            "estoque": 9,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "bluetooth"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fb",
+            "nome": "Webcam HD",
+            "descricao": "Câmera para videoconferência",
+            "preco": 210,
+            "estoque": 0,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "video",
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fa",
+            "nome": "Monitor 24",
+            "descricao": "Monitor Full HD",
+            "preco": 899.9,
+            "estoque": 10,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "monitor",
+              "fullhd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f7",
+            "nome": "Mini PC",
+            "descricao": "Computador compacto",
+            "preco": 1850,
+            "estoque": 7,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador",
+              "compacto"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f6",
+            "nome": "Desktop Gamer",
+            "descricao": "Computador para jogos",
+            "preco": 5800,
+            "estoque": 3,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador",
+              "gamer"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f5",
+            "nome": "Notebook Compacto",
+            "descricao": "Notebook leve",
+            "preco": 3100,
+            "estoque": 5,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f4",
+            "nome": "Notebook Pro",
+            "descricao": "Notebook para trabalho",
+            "preco": 4200,
+            "estoque": 8,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador",
+              "trabalho"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.552Z",
+            "updatedAt": "2026-11-30T23:20:33.552Z"
+          }
+        ],
+        "page": 1,
+        "limit": 50,
+        "total": 9,
+        "totalPages": 1
+      }
+    },
+    {
+      "teste": "Intervalo",
+      "method": "GET",
+      "path": "/api/products?limit=50&precoMin=100&precoMax=500",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "items": [
+          {
+            "_id": "6b0e04c122f8768c6aba5602",
+            "nome": "HD Externo 2TB",
+            "descricao": "Disco externo portátil",
+            "preco": 480,
+            "estoque": 11,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "hd",
+              "externo"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55ff",
+            "nome": "Microfone USB",
+            "descricao": "Microfone para gravação",
+            "preco": 350,
+            "estoque": 6,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "microfone",
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fd",
+            "nome": "Caixa Bluetooth",
+            "descricao": "Caixa portátil",
+            "preco": 230,
+            "estoque": 9,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "bluetooth"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fc",
+            "nome": "Headset USB",
+            "descricao": "Fone com microfone",
+            "preco": 190,
+            "estoque": 15,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "fone"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fb",
+            "nome": "Webcam HD",
+            "descricao": "Câmera para videoconferência",
+            "preco": 210,
+            "estoque": 0,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "video",
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f9",
+            "nome": "Teclado Mecânico",
+            "descricao": "Teclado ABNT2",
+            "preco": 280,
+            "estoque": 12,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "teclado"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          }
+        ],
+        "page": 1,
+        "limit": 50,
+        "total": 6,
+        "totalPages": 1
+      }
+    },
+    {
+      "teste": "Regex sem diferença entre maiúsculas e minúsculas",
+      "method": "GET",
+      "path": "/api/products?limit=50&termo=uSb",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "items": [
+          {
+            "_id": "6b0e04c122f8768c6aba55ff",
+            "nome": "Microfone USB",
+            "descricao": "Microfone para gravação",
+            "preco": 350,
+            "estoque": 6,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "microfone",
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fc",
+            "nome": "Headset USB",
+            "descricao": "Fone com microfone",
+            "preco": 190,
+            "estoque": 15,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "fone"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          }
+        ],
+        "page": 1,
+        "limit": 50,
+        "total": 2,
+        "totalPages": 1
+      }
+    },
+    {
+      "teste": "Regex literal",
+      "method": "GET",
+      "path": "/api/products?limit=50&termo=.*",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "items": [],
+        "page": 1,
+        "limit": 50,
+        "total": 0,
+        "totalPages": 0
+      }
+    },
+    {
+      "teste": "AND",
+      "method": "GET",
+      "path": "/api/products?limit=50&ativo=true&precoMin=100",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "items": [
+          {
+            "_id": "6b0e04c122f8768c6aba5602",
+            "nome": "HD Externo 2TB",
+            "descricao": "Disco externo portátil",
+            "preco": 480,
+            "estoque": 11,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "hd",
+              "externo"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5600",
+            "nome": "SSD 1TB",
+            "descricao": "Unidade de estado sólido",
+            "preco": 520,
+            "estoque": 20,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "ssd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55ff",
+            "nome": "Microfone USB",
+            "descricao": "Microfone para gravação",
+            "preco": 350,
+            "estoque": 6,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "microfone",
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fc",
+            "nome": "Headset USB",
+            "descricao": "Fone com microfone",
+            "preco": 190,
+            "estoque": 15,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "fone"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fa",
+            "nome": "Monitor 24",
+            "descricao": "Monitor Full HD",
+            "preco": 899.9,
+            "estoque": 10,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "monitor",
+              "fullhd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f9",
+            "nome": "Teclado Mecânico",
+            "descricao": "Teclado ABNT2",
+            "preco": 280,
+            "estoque": 12,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "teclado"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f6",
+            "nome": "Desktop Gamer",
+            "descricao": "Computador para jogos",
+            "preco": 5800,
+            "estoque": 3,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador",
+              "gamer"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f5",
+            "nome": "Notebook Compacto",
+            "descricao": "Notebook leve",
+            "preco": 3100,
+            "estoque": 5,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f4",
+            "nome": "Notebook Pro",
+            "descricao": "Notebook para trabalho",
+            "preco": 4200,
+            "estoque": 8,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador",
+              "trabalho"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.552Z",
+            "updatedAt": "2026-11-30T23:20:33.552Z"
+          }
+        ],
+        "page": 1,
+        "limit": 50,
+        "total": 9,
+        "totalPages": 1
+      }
+    },
+    {
+      "teste": "OR",
+      "method": "GET",
+      "path": "/api/products?limit=50&ativo=true&precoMin=100&modo=ou",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "items": [
+          {
+            "_id": "6b0e04c122f8768c6aba5602",
+            "nome": "HD Externo 2TB",
+            "descricao": "Disco externo portátil",
+            "preco": 480,
+            "estoque": 11,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "hd",
+              "externo"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5601",
+            "nome": "Pen Drive 64GB",
+            "descricao": "Armazenamento USB",
+            "preco": 45,
+            "estoque": 60,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5600",
+            "nome": "SSD 1TB",
+            "descricao": "Unidade de estado sólido",
+            "preco": 520,
+            "estoque": 20,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "ssd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55ff",
+            "nome": "Microfone USB",
+            "descricao": "Microfone para gravação",
+            "preco": 350,
+            "estoque": 6,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "microfone",
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fe",
+            "nome": "Fone Intra-auricular",
+            "descricao": "Fone compacto com fio",
+            "preco": 79.9,
+            "estoque": 25,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "fone",
+              "audio"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fd",
+            "nome": "Caixa Bluetooth",
+            "descricao": "Caixa portátil",
+            "preco": 230,
+            "estoque": 9,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "bluetooth"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fc",
+            "nome": "Headset USB",
+            "descricao": "Fone com microfone",
+            "preco": 190,
+            "estoque": 15,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "fone"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fb",
+            "nome": "Webcam HD",
+            "descricao": "Câmera para videoconferência",
+            "preco": 210,
+            "estoque": 0,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "video",
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fa",
+            "nome": "Monitor 24",
+            "descricao": "Monitor Full HD",
+            "preco": 899.9,
+            "estoque": 10,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "monitor",
+              "fullhd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f9",
+            "nome": "Teclado Mecânico",
+            "descricao": "Teclado ABNT2",
+            "preco": 280,
+            "estoque": 12,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "teclado"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f8",
+            "nome": "Mouse Óptico",
+            "descricao": "Mouse USB",
+            "preco": 65,
+            "estoque": 40,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f7",
+            "nome": "Mini PC",
+            "descricao": "Computador compacto",
+            "preco": 1850,
+            "estoque": 7,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador",
+              "compacto"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f6",
+            "nome": "Desktop Gamer",
+            "descricao": "Computador para jogos",
+            "preco": 5800,
+            "estoque": 3,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador",
+              "gamer"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f5",
+            "nome": "Notebook Compacto",
+            "descricao": "Notebook leve",
+            "preco": 3100,
+            "estoque": 5,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f4",
+            "nome": "Notebook Pro",
+            "descricao": "Notebook para trabalho",
+            "preco": 4200,
+            "estoque": 8,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador",
+              "trabalho"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.552Z",
+            "updatedAt": "2026-11-30T23:20:33.552Z"
+          }
+        ],
+        "page": 1,
+        "limit": 50,
+        "total": 15,
+        "totalPages": 1
+      }
+    },
+    {
+      "teste": "OR com estoque aplicado fora do OR",
+      "method": "GET",
+      "path": "/api/products?limit=50&ativo=true&precoMin=100&modo=ou&estoqueMax=5",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "items": [
+          {
+            "_id": "6b0e04c122f8768c6aba55fb",
+            "nome": "Webcam HD",
+            "descricao": "Câmera para videoconferência",
+            "preco": 210,
+            "estoque": 0,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "video",
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f6",
+            "nome": "Desktop Gamer",
+            "descricao": "Computador para jogos",
+            "preco": 5800,
+            "estoque": 3,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador",
+              "gamer"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f5",
+            "nome": "Notebook Compacto",
+            "descricao": "Notebook leve",
+            "preco": 3100,
+            "estoque": 5,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          }
+        ],
+        "page": 1,
+        "limit": 50,
+        "total": 3,
+        "totalPages": 1
+      }
+    },
+    {
+      "teste": "Existência",
+      "method": "GET",
+      "path": "/api/products?limit=50&somenteComDescricao=true",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "items": [
+          {
+            "_id": "6b0e04c122f8768c6aba5603",
+            "nome": "Cartão de Memória 128GB",
+            "descricao": "Cartão microSD",
+            "preco": 95,
+            "estoque": 0,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "memoria",
+              "microsd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5602",
+            "nome": "HD Externo 2TB",
+            "descricao": "Disco externo portátil",
+            "preco": 480,
+            "estoque": 11,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "hd",
+              "externo"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5601",
+            "nome": "Pen Drive 64GB",
+            "descricao": "Armazenamento USB",
+            "preco": 45,
+            "estoque": 60,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5600",
+            "nome": "SSD 1TB",
+            "descricao": "Unidade de estado sólido",
+            "preco": 520,
+            "estoque": 20,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "ssd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55ff",
+            "nome": "Microfone USB",
+            "descricao": "Microfone para gravação",
+            "preco": 350,
+            "estoque": 6,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "microfone",
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fe",
+            "nome": "Fone Intra-auricular",
+            "descricao": "Fone compacto com fio",
+            "preco": 79.9,
+            "estoque": 25,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "fone",
+              "audio"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fd",
+            "nome": "Caixa Bluetooth",
+            "descricao": "Caixa portátil",
+            "preco": 230,
+            "estoque": 9,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "bluetooth"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fc",
+            "nome": "Headset USB",
+            "descricao": "Fone com microfone",
+            "preco": 190,
+            "estoque": 15,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "fone"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fb",
+            "nome": "Webcam HD",
+            "descricao": "Câmera para videoconferência",
+            "preco": 210,
+            "estoque": 0,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "video",
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fa",
+            "nome": "Monitor 24",
+            "descricao": "Monitor Full HD",
+            "preco": 899.9,
+            "estoque": 10,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "monitor",
+              "fullhd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f9",
+            "nome": "Teclado Mecânico",
+            "descricao": "Teclado ABNT2",
+            "preco": 280,
+            "estoque": 12,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "teclado"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f8",
+            "nome": "Mouse Óptico",
+            "descricao": "Mouse USB",
+            "preco": 65,
+            "estoque": 40,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f7",
+            "nome": "Mini PC",
+            "descricao": "Computador compacto",
+            "preco": 1850,
+            "estoque": 7,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador",
+              "compacto"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f6",
+            "nome": "Desktop Gamer",
+            "descricao": "Computador para jogos",
+            "preco": 5800,
+            "estoque": 3,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador",
+              "gamer"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f5",
+            "nome": "Notebook Compacto",
+            "descricao": "Notebook leve",
+            "preco": 3100,
+            "estoque": 5,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f4",
+            "nome": "Notebook Pro",
+            "descricao": "Notebook para trabalho",
+            "preco": 4200,
+            "estoque": 8,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador",
+              "trabalho"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.552Z",
+            "updatedAt": "2026-11-30T23:20:33.552Z"
+          }
+        ],
+        "page": 1,
+        "limit": 50,
+        "total": 16,
+        "totalPages": 1
+      }
+    },
+    {
+      "teste": "Categoria e situação",
+      "method": "GET",
+      "path": "/api/products?limit=50&categoriaId=6b0e04c122f8768c6aba55f1&ativo=true",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "items": [
+          {
+            "_id": "6b0e04c122f8768c6aba5602",
+            "nome": "HD Externo 2TB",
+            "descricao": "Disco externo portátil",
+            "preco": 480,
+            "estoque": 11,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "hd",
+              "externo"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5601",
+            "nome": "Pen Drive 64GB",
+            "descricao": "Armazenamento USB",
+            "preco": 45,
+            "estoque": 60,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5600",
+            "nome": "SSD 1TB",
+            "descricao": "Unidade de estado sólido",
+            "preco": 520,
+            "estoque": 20,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "ssd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          }
+        ],
+        "page": 1,
+        "limit": 50,
+        "total": 3,
+        "totalPages": 1
+      }
+    },
+    {
+      "teste": "Página 1",
+      "method": "GET",
+      "path": "/api/products?page=1&limit=5",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "items": [
+          {
+            "_id": "6b0e04c122f8768c6aba5603",
+            "nome": "Cartão de Memória 128GB",
+            "descricao": "Cartão microSD",
+            "preco": 95,
+            "estoque": 0,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "memoria",
+              "microsd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5602",
+            "nome": "HD Externo 2TB",
+            "descricao": "Disco externo portátil",
+            "preco": 480,
+            "estoque": 11,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "hd",
+              "externo"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5601",
+            "nome": "Pen Drive 64GB",
+            "descricao": "Armazenamento USB",
+            "preco": 45,
+            "estoque": 60,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5600",
+            "nome": "SSD 1TB",
+            "descricao": "Unidade de estado sólido",
+            "preco": 520,
+            "estoque": 20,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "ssd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55ff",
+            "nome": "Microfone USB",
+            "descricao": "Microfone para gravação",
+            "preco": 350,
+            "estoque": 6,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "microfone",
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          }
+        ],
+        "page": 1,
+        "limit": 5,
+        "total": 16,
+        "totalPages": 4
+      }
+    },
+    {
+      "teste": "Página 2",
+      "method": "GET",
+      "path": "/api/products?page=2&limit=5",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "items": [
+          {
+            "_id": "6b0e04c122f8768c6aba55fe",
+            "nome": "Fone Intra-auricular",
+            "descricao": "Fone compacto com fio",
+            "preco": 79.9,
+            "estoque": 25,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "fone",
+              "audio"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fd",
+            "nome": "Caixa Bluetooth",
+            "descricao": "Caixa portátil",
+            "preco": 230,
+            "estoque": 9,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "bluetooth"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fc",
+            "nome": "Headset USB",
+            "descricao": "Fone com microfone",
+            "preco": 190,
+            "estoque": 15,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "fone"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fb",
+            "nome": "Webcam HD",
+            "descricao": "Câmera para videoconferência",
+            "preco": 210,
+            "estoque": 0,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "video",
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fa",
+            "nome": "Monitor 24",
+            "descricao": "Monitor Full HD",
+            "preco": 899.9,
+            "estoque": 10,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "monitor",
+              "fullhd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          }
+        ],
+        "page": 2,
+        "limit": 5,
+        "total": 16,
+        "totalPages": 4
+      }
+    },
+    {
+      "teste": "Ordenação estável",
+      "method": "GET",
+      "path": "/api/products?page=1&limit=5",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "items": [
+          {
+            "_id": "6b0e04c122f8768c6aba5603",
+            "nome": "Cartão de Memória 128GB",
+            "descricao": "Cartão microSD",
+            "preco": 95,
+            "estoque": 0,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "memoria",
+              "microsd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5602",
+            "nome": "HD Externo 2TB",
+            "descricao": "Disco externo portátil",
+            "preco": 480,
+            "estoque": 11,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "hd",
+              "externo"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5601",
+            "nome": "Pen Drive 64GB",
+            "descricao": "Armazenamento USB",
+            "preco": 45,
+            "estoque": 60,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5600",
+            "nome": "SSD 1TB",
+            "descricao": "Unidade de estado sólido",
+            "preco": 520,
+            "estoque": 20,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "ssd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55ff",
+            "nome": "Microfone USB",
+            "descricao": "Microfone para gravação",
+            "preco": 350,
+            "estoque": 6,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "microfone",
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          }
+        ],
+        "page": 1,
+        "limit": 5,
+        "total": 16,
+        "totalPages": 4
+      }
+    },
+    {
+      "teste": "Paginação padrão",
+      "method": "GET",
+      "path": "/api/products",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "items": [
+          {
+            "_id": "6b0e04c122f8768c6aba5603",
+            "nome": "Cartão de Memória 128GB",
+            "descricao": "Cartão microSD",
+            "preco": 95,
+            "estoque": 0,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "memoria",
+              "microsd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5602",
+            "nome": "HD Externo 2TB",
+            "descricao": "Disco externo portátil",
+            "preco": 480,
+            "estoque": 11,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "hd",
+              "externo"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5601",
+            "nome": "Pen Drive 64GB",
+            "descricao": "Armazenamento USB",
+            "preco": 45,
+            "estoque": 60,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5600",
+            "nome": "SSD 1TB",
+            "descricao": "Unidade de estado sólido",
+            "preco": 520,
+            "estoque": 20,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "ssd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55ff",
+            "nome": "Microfone USB",
+            "descricao": "Microfone para gravação",
+            "preco": 350,
+            "estoque": 6,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "microfone",
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fe",
+            "nome": "Fone Intra-auricular",
+            "descricao": "Fone compacto com fio",
+            "preco": 79.9,
+            "estoque": 25,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "fone",
+              "audio"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fd",
+            "nome": "Caixa Bluetooth",
+            "descricao": "Caixa portátil",
+            "preco": 230,
+            "estoque": 9,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "bluetooth"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fc",
+            "nome": "Headset USB",
+            "descricao": "Fone com microfone",
+            "preco": 190,
+            "estoque": 15,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "fone"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fb",
+            "nome": "Webcam HD",
+            "descricao": "Câmera para videoconferência",
+            "preco": 210,
+            "estoque": 0,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "video",
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fa",
+            "nome": "Monitor 24",
+            "descricao": "Monitor Full HD",
+            "preco": 899.9,
+            "estoque": 10,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "monitor",
+              "fullhd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          }
+        ],
+        "page": 1,
+        "limit": 10,
+        "total": 16,
+        "totalPages": 2
+      }
+    },
+    {
+      "teste": "Limite 100 reduzido a 50",
+      "method": "GET",
+      "path": "/api/products?limit=100",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "items": [
+          {
+            "_id": "6b0e04c122f8768c6aba5603",
+            "nome": "Cartão de Memória 128GB",
+            "descricao": "Cartão microSD",
+            "preco": 95,
+            "estoque": 0,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "memoria",
+              "microsd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5602",
+            "nome": "HD Externo 2TB",
+            "descricao": "Disco externo portátil",
+            "preco": 480,
+            "estoque": 11,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "hd",
+              "externo"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5601",
+            "nome": "Pen Drive 64GB",
+            "descricao": "Armazenamento USB",
+            "preco": 45,
+            "estoque": 60,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba5600",
+            "nome": "SSD 1TB",
+            "descricao": "Unidade de estado sólido",
+            "preco": 520,
+            "estoque": 20,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "ssd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55ff",
+            "nome": "Microfone USB",
+            "descricao": "Microfone para gravação",
+            "preco": 350,
+            "estoque": 6,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "microfone",
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.554Z",
+            "updatedAt": "2026-11-30T23:20:33.554Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fe",
+            "nome": "Fone Intra-auricular",
+            "descricao": "Fone compacto com fio",
+            "preco": 79.9,
+            "estoque": 25,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "fone",
+              "audio"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fd",
+            "nome": "Caixa Bluetooth",
+            "descricao": "Caixa portátil",
+            "preco": 230,
+            "estoque": 9,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "bluetooth"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fc",
+            "nome": "Headset USB",
+            "descricao": "Fone com microfone",
+            "preco": 190,
+            "estoque": 15,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f0",
+            "tags": [
+              "fone"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fb",
+            "nome": "Webcam HD",
+            "descricao": "Câmera para videoconferência",
+            "preco": 210,
+            "estoque": 0,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "video",
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55fa",
+            "nome": "Monitor 24",
+            "descricao": "Monitor Full HD",
+            "preco": 899.9,
+            "estoque": 10,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "monitor",
+              "fullhd"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f9",
+            "nome": "Teclado Mecânico",
+            "descricao": "Teclado ABNT2",
+            "preco": 280,
+            "estoque": 12,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "teclado"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f8",
+            "nome": "Mouse Óptico",
+            "descricao": "Mouse USB",
+            "preco": 65,
+            "estoque": 40,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ef",
+            "tags": [
+              "usb"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f7",
+            "nome": "Mini PC",
+            "descricao": "Computador compacto",
+            "preco": 1850,
+            "estoque": 7,
+            "ativo": false,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador",
+              "compacto"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f6",
+            "nome": "Desktop Gamer",
+            "descricao": "Computador para jogos",
+            "preco": 5800,
+            "estoque": 3,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador",
+              "gamer"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f5",
+            "nome": "Notebook Compacto",
+            "descricao": "Notebook leve",
+            "preco": 3100,
+            "estoque": 5,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.553Z",
+            "updatedAt": "2026-11-30T23:20:33.553Z"
+          },
+          {
+            "_id": "6b0e04c122f8768c6aba55f4",
+            "nome": "Notebook Pro",
+            "descricao": "Notebook para trabalho",
+            "preco": 4200,
+            "estoque": 8,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55ee",
+            "tags": [
+              "computador",
+              "trabalho"
+            ],
+            "__v": 0,
+            "createdAt": "2026-11-30T23:20:33.552Z",
+            "updatedAt": "2026-11-30T23:20:33.552Z"
+          }
+        ],
+        "page": 1,
+        "limit": 50,
+        "total": 16,
+        "totalPages": 1
+      }
+    },
+    {
+      "teste": "Página além do total",
+      "method": "GET",
+      "path": "/api/products?page=999",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "items": [],
+        "page": 999,
+        "limit": 10,
+        "total": 16,
+        "totalPages": 2
+      }
+    },
+    {
+      "teste": "Relatório agregado inicial",
+      "method": "GET",
+      "path": "/api/reports/stock-by-category",
+      "esperado": 200,
+      "status": 200,
+      "response": [
+        {
+          "quantidadeProdutos": 3,
+          "totalUnidades": 16,
+          "categoriaId": "6b0e04c122f8768c6aba55ee",
+          "categoria": "Informática",
+          "valorTotal": 66500
+        },
+        {
+          "quantidadeProdutos": 3,
+          "totalUnidades": 91,
+          "categoriaId": "6b0e04c122f8768c6aba55f1",
+          "categoria": "Armazenamento",
+          "valorTotal": 18380
+        },
+        {
+          "quantidadeProdutos": 3,
+          "totalUnidades": 62,
+          "categoriaId": "6b0e04c122f8768c6aba55ef",
+          "categoria": "Periféricos",
+          "valorTotal": 14959
+        },
+        {
+          "quantidadeProdutos": 3,
+          "totalUnidades": 46,
+          "categoriaId": "6b0e04c122f8768c6aba55f0",
+          "categoria": "Áudio",
+          "valorTotal": 6947.5
+        }
+      ]
+    },
+    {
+      "teste": "Criação válida sem descrição",
+      "method": "POST",
+      "path": "/api/products",
+      "body": {
+        "nome": " Hub USB [Teste] ",
+        "preco": 99.9,
+        "estoque": 10,
+        "categoriaId": "6b0e04c122f8768c6aba55f1",
+        "tags": [
+          "usb",
+          "teste"
+        ]
+      },
+      "esperado": 201,
+      "status": 201,
+      "response": {
+        "nome": "Hub USB [Teste]",
+        "preco": 99.9,
+        "estoque": 10,
+        "ativo": true,
+        "categoriaId": "6b0e04c122f8768c6aba55f1",
+        "tags": [
+          "usb",
+          "teste"
+        ],
+        "_id": "6b0e04deb6a0de6d2a5ee6a9",
+        "createdAt": "2026-11-30T23:21:02.474Z",
+        "updatedAt": "2026-11-30T23:21:02.474Z",
+        "__v": 0
+      }
+    },
+    {
+      "teste": "Consulta do produto criado",
+      "method": "GET",
+      "path": "/api/products/6b0e04deb6a0de6d2a5ee6a9",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "_id": "6b0e04deb6a0de6d2a5ee6a9",
+        "nome": "Hub USB [Teste]",
+        "preco": 99.9,
+        "estoque": 10,
+        "ativo": true,
+        "categoriaId": "6b0e04c122f8768c6aba55f1",
+        "tags": [
+          "usb",
+          "teste"
+        ],
+        "createdAt": "2026-11-30T23:21:02.474Z",
+        "updatedAt": "2026-11-30T23:21:02.474Z",
+        "__v": 0
+      }
+    },
+    {
+      "teste": "Descrição ausente com $exists:false",
+      "method": "GET",
+      "path": "/api/products?somenteComDescricao=false&limit=50",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "items": [
+          {
+            "_id": "6b0e04deb6a0de6d2a5ee6a9",
+            "nome": "Hub USB [Teste]",
+            "preco": 99.9,
+            "estoque": 10,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "usb",
+              "teste"
+            ],
+            "createdAt": "2026-11-30T23:21:02.474Z",
+            "updatedAt": "2026-11-30T23:21:02.474Z",
+            "__v": 0
+          }
+        ],
+        "page": 1,
+        "limit": 50,
+        "total": 1,
+        "totalPages": 1
+      }
+    },
+    {
+      "teste": "Busca com colchetes literais",
+      "method": "GET",
+      "path": "/api/products?termo=%5BTeste%5D",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "items": [
+          {
+            "_id": "6b0e04deb6a0de6d2a5ee6a9",
+            "nome": "Hub USB [Teste]",
+            "preco": 99.9,
+            "estoque": 10,
+            "ativo": true,
+            "categoriaId": "6b0e04c122f8768c6aba55f1",
+            "tags": [
+              "usb",
+              "teste"
+            ],
+            "createdAt": "2026-11-30T23:21:02.474Z",
+            "updatedAt": "2026-11-30T23:21:02.474Z",
+            "__v": 0
+          }
+        ],
+        "page": 1,
+        "limit": 10,
+        "total": 1,
+        "totalPages": 1
+      }
+    },
+    {
+      "teste": "Atualização com $set e $inc",
+      "method": "PATCH",
+      "path": "/api/products/6b0e04deb6a0de6d2a5ee6a9",
+      "body": {
+        "preco": 950,
+        "descricao": "Monitor atualizado",
+        "estoqueDelta": -2
+      },
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "_id": "6b0e04deb6a0de6d2a5ee6a9",
+        "nome": "Hub USB [Teste]",
+        "preco": 950,
+        "estoque": 8,
+        "ativo": true,
+        "categoriaId": "6b0e04c122f8768c6aba55f1",
+        "tags": [
+          "usb",
+          "teste"
+        ],
+        "createdAt": "2026-11-30T23:21:02.474Z",
+        "updatedAt": "2026-11-30T23:21:02.526Z",
+        "__v": 0,
+        "descricao": "Monitor atualizado"
+      }
+    },
+    {
+      "teste": "Retirada além do saldo",
+      "method": "PATCH",
+      "path": "/api/products/6b0e04deb6a0de6d2a5ee6a9",
+      "body": {
+        "estoqueDelta": -9
+      },
+      "esperado": 409,
+      "status": 409,
+      "response": {
+        "erro": "A alteração ultrapassa os limites do estoque."
+      }
+    },
+    {
+      "teste": "Retirada concorrente A",
+      "method": "PATCH",
+      "path": "/api/products/6b0e04deb6a0de6d2a5ee6a9",
+      "body": {
+        "estoqueDelta": -5
+      },
+      "esperado": [
+        200,
+        409
+      ],
+      "status": 200,
+      "response": {
+        "_id": "6b0e04deb6a0de6d2a5ee6a9",
+        "nome": "Hub USB [Teste]",
+        "preco": 950,
+        "estoque": 3,
+        "ativo": true,
+        "categoriaId": "6b0e04c122f8768c6aba55f1",
+        "tags": [
+          "usb",
+          "teste"
+        ],
+        "createdAt": "2026-11-30T23:21:02.474Z",
+        "updatedAt": "2026-11-30T23:21:02.564Z",
+        "__v": 0,
+        "descricao": "Monitor atualizado"
+      }
+    },
+    {
+      "teste": "Retirada concorrente B",
+      "method": "PATCH",
+      "path": "/api/products/6b0e04deb6a0de6d2a5ee6a9",
+      "body": {
+        "estoqueDelta": -5
+      },
+      "esperado": [
+        200,
+        409
+      ],
+      "status": 409,
+      "response": {
+        "erro": "A alteração ultrapassa os limites do estoque."
+      }
+    },
+    {
+      "teste": "Saldo após concorrência",
+      "method": "GET",
+      "path": "/api/products/6b0e04deb6a0de6d2a5ee6a9",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "_id": "6b0e04deb6a0de6d2a5ee6a9",
+        "nome": "Hub USB [Teste]",
+        "preco": 950,
+        "estoque": 3,
+        "ativo": true,
+        "categoriaId": "6b0e04c122f8768c6aba55f1",
+        "tags": [
+          "usb",
+          "teste"
+        ],
+        "createdAt": "2026-11-30T23:21:02.474Z",
+        "updatedAt": "2026-11-30T23:21:02.564Z",
+        "__v": 0,
+        "descricao": "Monitor atualizado"
+      }
+    },
+    {
+      "teste": "POST rejeita {\"preco\":-1}",
+      "method": "POST",
+      "path": "/api/products",
+      "body": {
+        "nome": " Hub USB [Teste] ",
+        "preco": -1,
+        "estoque": 10,
+        "categoriaId": "6b0e04c122f8768c6aba55f1",
+        "tags": [
+          "usb",
+          "teste"
+        ]
+      },
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "preco deve ser um número não negativo."
+      }
+    },
+    {
+      "teste": "POST rejeita {\"preco\":\"10\"}",
+      "method": "POST",
+      "path": "/api/products",
+      "body": {
+        "nome": " Hub USB [Teste] ",
+        "preco": "10",
+        "estoque": 10,
+        "categoriaId": "6b0e04c122f8768c6aba55f1",
+        "tags": [
+          "usb",
+          "teste"
+        ]
+      },
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "preco deve ser um número não negativo."
+      }
+    },
+    {
+      "teste": "POST rejeita {\"estoque\":1.5}",
+      "method": "POST",
+      "path": "/api/products",
+      "body": {
+        "nome": " Hub USB [Teste] ",
+        "preco": 99.9,
+        "estoque": 1.5,
+        "categoriaId": "6b0e04c122f8768c6aba55f1",
+        "tags": [
+          "usb",
+          "teste"
+        ]
+      },
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "estoque deve ser inteiro válido."
+      }
+    },
+    {
+      "teste": "POST rejeita {\"estoque\":-1}",
+      "method": "POST",
+      "path": "/api/products",
+      "body": {
+        "nome": " Hub USB [Teste] ",
+        "preco": 99.9,
+        "estoque": -1,
+        "categoriaId": "6b0e04c122f8768c6aba55f1",
+        "tags": [
+          "usb",
+          "teste"
+        ]
+      },
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "estoque deve ser inteiro válido."
+      }
+    },
+    {
+      "teste": "POST rejeita {\"ativo\":\"true\"}",
+      "method": "POST",
+      "path": "/api/products",
+      "body": {
+        "nome": " Hub USB [Teste] ",
+        "preco": 99.9,
+        "estoque": 10,
+        "categoriaId": "6b0e04c122f8768c6aba55f1",
+        "tags": [
+          "usb",
+          "teste"
+        ],
+        "ativo": "true"
+      },
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "ativo deve ser booleano."
+      }
+    },
+    {
+      "teste": "POST rejeita {\"nome\":\" \"}",
+      "method": "POST",
+      "path": "/api/products",
+      "body": {
+        "nome": " ",
+        "preco": 99.9,
+        "estoque": 10,
+        "categoriaId": "6b0e04c122f8768c6aba55f1",
+        "tags": [
+          "usb",
+          "teste"
+        ]
+      },
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "nome possui tamanho ou tipo inválido."
+      }
+    },
+    {
+      "teste": "POST rejeita {\"tags\":[{}]}",
+      "method": "POST",
+      "path": "/api/products",
+      "body": {
+        "nome": " Hub USB [Teste] ",
+        "preco": 99.9,
+        "estoque": 10,
+        "categoriaId": "6b0e04c122f8768c6aba55f1",
+        "tags": [
+          {}
+        ]
+      },
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "tags deve conter até 20 textos de 1 a 50 caracteres."
+      }
+    },
+    {
+      "teste": "POST rejeita {\"categoriaId\":\"invalido\"}",
+      "method": "POST",
+      "path": "/api/products",
+      "body": {
+        "nome": " Hub USB [Teste] ",
+        "preco": 99.9,
+        "estoque": 10,
+        "categoriaId": "invalido",
+        "tags": [
+          "usb",
+          "teste"
+        ]
+      },
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "ID inválido."
+      }
+    },
+    {
+      "teste": "POST rejeita {\"categoriaId\":\"000000000000000000000000\"}",
+      "method": "POST",
+      "path": "/api/products",
+      "body": {
+        "nome": " Hub USB [Teste] ",
+        "preco": 99.9,
+        "estoque": 10,
+        "categoriaId": "000000000000000000000000",
+        "tags": [
+          "usb",
+          "teste"
+        ]
+      },
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "Categoria não encontrada."
+      }
+    },
+    {
+      "teste": "POST rejeita {\"$set\":{\"preco\":1}}",
+      "method": "POST",
+      "path": "/api/products",
+      "body": {
+        "nome": " Hub USB [Teste] ",
+        "preco": 99.9,
+        "estoque": 10,
+        "categoriaId": "6b0e04c122f8768c6aba55f1",
+        "tags": [
+          "usb",
+          "teste"
+        ],
+        "$set": {
+          "preco": 1
+        }
+      },
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "Campos não permitidos ou corpo vazio."
+      }
+    },
+    {
+      "teste": "POST sem campos obrigatórios",
+      "method": "POST",
+      "path": "/api/products",
+      "body": {},
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "Campos não permitidos ou corpo vazio."
+      }
+    },
+    {
+      "teste": "PATCH rejeita operadores diretos",
+      "method": "PATCH",
+      "path": "/api/products/6b0e04deb6a0de6d2a5ee6a9",
+      "body": {
+        "$inc": {
+          "estoque": 10
+        }
+      },
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "Campos não permitidos ou corpo vazio."
+      }
+    },
+    {
+      "teste": "PATCH rejeita estoque e delta juntos",
+      "method": "PATCH",
+      "path": "/api/products/6b0e04deb6a0de6d2a5ee6a9",
+      "body": {
+        "estoque": 10,
+        "estoqueDelta": 1
+      },
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "Informe estoque ou estoqueDelta, não ambos."
+      }
+    },
+    {
+      "teste": "PATCH rejeita delta fracionário",
+      "method": "PATCH",
+      "path": "/api/products/6b0e04deb6a0de6d2a5ee6a9",
+      "body": {
+        "estoqueDelta": 0.5
+      },
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "estoqueDelta deve ser inteiro válido."
+      }
+    },
+    {
+      "teste": "ID malformado",
+      "method": "GET",
+      "path": "/api/products/invalido",
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "ID inválido."
+      }
+    },
+    {
+      "teste": "ID inexistente",
+      "method": "GET",
+      "path": "/api/products/000000000000000000000000",
+      "esperado": 404,
+      "status": 404,
+      "response": {
+        "erro": "Produto não encontrado."
+      }
+    },
+    {
+      "teste": "PATCH inexistente",
+      "method": "PATCH",
+      "path": "/api/products/000000000000000000000000",
+      "body": {
+        "preco": 10
+      },
+      "esperado": 404,
+      "status": 404,
+      "response": {
+        "erro": "Produto não encontrado."
+      }
+    },
+    {
+      "teste": "DELETE inexistente",
+      "method": "DELETE",
+      "path": "/api/products/000000000000000000000000",
+      "esperado": 404,
+      "status": 404,
+      "response": {
+        "erro": "Produto não encontrado."
+      }
+    },
+    {
+      "teste": "Consulta inválida page=0",
+      "method": "GET",
+      "path": "/api/products?page=0",
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "page deve ser um inteiro positivo."
+      }
+    },
+    {
+      "teste": "Consulta inválida page=1.5",
+      "method": "GET",
+      "path": "/api/products?page=1.5",
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "page deve ser um inteiro positivo."
+      }
+    },
+    {
+      "teste": "Consulta inválida limit=0",
+      "method": "GET",
+      "path": "/api/products?limit=0",
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "limit deve ser um inteiro positivo."
+      }
+    },
+    {
+      "teste": "Consulta inválida limit=-1",
+      "method": "GET",
+      "path": "/api/products?limit=-1",
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "limit deve ser um inteiro positivo."
+      }
+    },
+    {
+      "teste": "Consulta inválida page=abc",
+      "method": "GET",
+      "path": "/api/products?page=abc",
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "page deve ser um inteiro positivo."
+      }
+    },
+    {
+      "teste": "Consulta inválida page=1&page=2",
+      "method": "GET",
+      "path": "/api/products?page=1&page=2",
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "Parâmetro de consulta inválido."
+      }
+    },
+    {
+      "teste": "Consulta inválida ativo[$ne]=false",
+      "method": "GET",
+      "path": "/api/products?ativo[$ne]=false",
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "Parâmetro de consulta inválido."
+      }
+    },
+    {
+      "teste": "Consulta inválida $where=true",
+      "method": "GET",
+      "path": "/api/products?$where=true",
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "Parâmetro de consulta inválido."
+      }
+    },
+    {
+      "teste": "Consulta inválida ativo=1",
+      "method": "GET",
+      "path": "/api/products?ativo=1",
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "ativo deve ser true ou false."
+      }
+    },
+    {
+      "teste": "Consulta inválida precoMin=500&precoMax=100",
+      "method": "GET",
+      "path": "/api/products?precoMin=500&precoMax=100",
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "Intervalo de preço inválido."
+      }
+    },
+    {
+      "teste": "Consulta inválida estoqueMax=1.5",
+      "method": "GET",
+      "path": "/api/products?estoqueMax=1.5",
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "estoqueMax deve ser inteiro."
+      }
+    },
+    {
+      "teste": "Consulta inválida termo=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "method": "GET",
+      "path": "/api/products?termo=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "esperado": 400,
+      "status": 400,
+      "response": {
+        "erro": "termo deve ter entre 1 e 80 caracteres."
+      }
+    },
+    {
+      "teste": "Exclusão lógica",
+      "method": "DELETE",
+      "path": "/api/products/6b0e04deb6a0de6d2a5ee6a9",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "_id": "6b0e04deb6a0de6d2a5ee6a9",
+        "nome": "Hub USB [Teste]",
+        "preco": 950,
+        "estoque": 3,
+        "ativo": false,
+        "categoriaId": "6b0e04c122f8768c6aba55f1",
+        "tags": [
+          "usb",
+          "teste"
+        ],
+        "createdAt": "2026-11-30T23:21:02.474Z",
+        "updatedAt": "2026-11-30T23:21:02.714Z",
+        "__v": 0,
+        "descricao": "Monitor atualizado"
+      }
+    },
+    {
+      "teste": "Histórico preservado",
+      "method": "GET",
+      "path": "/api/products/6b0e04deb6a0de6d2a5ee6a9",
+      "esperado": 200,
+      "status": 200,
+      "response": {
+        "_id": "6b0e04deb6a0de6d2a5ee6a9",
+        "nome": "Hub USB [Teste]",
+        "preco": 950,
+        "estoque": 3,
+        "ativo": false,
+        "categoriaId": "6b0e04c122f8768c6aba55f1",
+        "tags": [
+          "usb",
+          "teste"
+        ],
+        "createdAt": "2026-11-30T23:21:02.474Z",
+        "updatedAt": "2026-11-30T23:21:02.714Z",
+        "__v": 0,
+        "descricao": "Monitor atualizado"
+      }
+    },
+    {
+      "teste": "Relatório após desativação",
+      "method": "GET",
+      "path": "/api/reports/stock-by-category",
+      "esperado": 200,
+      "status": 200,
+      "response": [
+        {
+          "quantidadeProdutos": 3,
+          "totalUnidades": 16,
+          "categoriaId": "6b0e04c122f8768c6aba55ee",
+          "categoria": "Informática",
+          "valorTotal": 66500
+        },
+        {
+          "quantidadeProdutos": 3,
+          "totalUnidades": 91,
+          "categoriaId": "6b0e04c122f8768c6aba55f1",
+          "categoria": "Armazenamento",
+          "valorTotal": 18380
+        },
+        {
+          "quantidadeProdutos": 3,
+          "totalUnidades": 62,
+          "categoriaId": "6b0e04c122f8768c6aba55ef",
+          "categoria": "Periféricos",
+          "valorTotal": 14959
+        },
+        {
+          "quantidadeProdutos": 3,
+          "totalUnidades": 46,
+          "categoriaId": "6b0e04c122f8768c6aba55f0",
+          "categoria": "Áudio",
+          "valorTotal": 6947.5
+        }
+      ]
+    }
+  ]
+}

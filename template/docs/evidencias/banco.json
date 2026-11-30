@@ -1,0 +1,266 @@
+{
+  "executadoEm": "2026-11-30T23:22:26.643Z",
+  "mongoDB": "7.0.24",
+  "database": "avaliacao_nosql_dsm_p2",
+  "restoreDatabase": "avaliacao_nosql_dsm_p2_restore",
+  "seguranca": {
+    "autenticacao": true,
+    "bindIp": "127.0.0.1",
+    "usuarioAplicacao": "p2_app",
+    "roles": [
+      {
+        "role": "readWrite",
+        "db": "avaliacao_nosql_dsm_p2"
+      }
+    ],
+    "operacaoAdministrativaNegada": 13
+  },
+  "explain": {
+    "consultaGuia": {
+      "filter": {
+        "ativo": true,
+        "preco": {
+          "$gte": 100,
+          "$lte": 1000
+        }
+      },
+      "executionTimeMillis": 0,
+      "totalDocsExamined": 17,
+      "totalKeysExamined": 0,
+      "nReturned": 6,
+      "winningPlan": {
+        "stage": "COLLSCAN",
+        "filter": {
+          "$and": [
+            {
+              "ativo": {
+                "$eq": true
+              }
+            },
+            {
+              "preco": {
+                "$lte": 1000
+              }
+            },
+            {
+              "preco": {
+                "$gte": 100
+              }
+            }
+          ]
+        },
+        "direction": "forward"
+      }
+    },
+    "consultaPorCategoria": {
+      "filter": {
+        "categoriaId": {
+          "$oid": "6b0e04c122f8768c6aba55ee"
+        },
+        "ativo": true
+      },
+      "sort": {
+        "createdAt": -1,
+        "_id": -1
+      },
+      "semIndice": {
+        "executionTimeMillis": 1,
+        "totalDocsExamined": 17,
+        "totalKeysExamined": 0,
+        "nReturned": 3,
+        "winningPlan": {
+          "stage": "SORT",
+          "sortPattern": {
+            "createdAt": -1,
+            "_id": -1
+          },
+          "memLimit": 104857600,
+          "limitAmount": 10,
+          "type": "simple",
+          "inputStage": {
+            "stage": "COLLSCAN",
+            "filter": {
+              "$and": [
+                {
+                  "ativo": {
+                    "$eq": true
+                  }
+                },
+                {
+                  "categoriaId": {
+                    "$eq": {
+                      "$oid": "6b0e04c122f8768c6aba55ee"
+                    }
+                  }
+                }
+              ]
+            },
+            "direction": "forward"
+          }
+        }
+      },
+      "planoAutomatico": {
+        "executionTimeMillis": 0,
+        "totalDocsExamined": 3,
+        "totalKeysExamined": 3,
+        "nReturned": 3,
+        "winningPlan": {
+          "stage": "LIMIT",
+          "limitAmount": 10,
+          "inputStage": {
+            "stage": "FETCH",
+            "inputStage": {
+              "stage": "IXSCAN",
+              "keyPattern": {
+                "categoriaId": 1,
+                "ativo": 1,
+                "createdAt": -1,
+                "_id": -1
+              },
+              "indexName": "categoriaId_1_ativo_1_createdAt_-1__id_-1",
+              "isMultiKey": false,
+              "multiKeyPaths": {
+                "categoriaId": [],
+                "ativo": [],
+                "createdAt": [],
+                "_id": []
+              },
+              "isUnique": false,
+              "isSparse": false,
+              "isPartial": false,
+              "indexVersion": 2,
+              "direction": "forward",
+              "indexBounds": {
+                "categoriaId": [
+                  "[ObjectId('6b0e04c122f8768c6aba55ee'), ObjectId('6b0e04c122f8768c6aba55ee')]"
+                ],
+                "ativo": [
+                  "[true, true]"
+                ],
+                "createdAt": [
+                  "[MaxKey, MinKey]"
+                ],
+                "_id": [
+                  "[MaxKey, MinKey]"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "comIndice": {
+        "executionTimeMillis": 0,
+        "totalDocsExamined": 3,
+        "totalKeysExamined": 3,
+        "nReturned": 3,
+        "winningPlan": {
+          "stage": "LIMIT",
+          "limitAmount": 10,
+          "inputStage": {
+            "stage": "FETCH",
+            "inputStage": {
+              "stage": "IXSCAN",
+              "keyPattern": {
+                "categoriaId": 1,
+                "ativo": 1,
+                "createdAt": -1,
+                "_id": -1
+              },
+              "indexName": "categoriaId_1_ativo_1_createdAt_-1__id_-1",
+              "isMultiKey": false,
+              "multiKeyPaths": {
+                "categoriaId": [],
+                "ativo": [],
+                "createdAt": [],
+                "_id": []
+              },
+              "isUnique": false,
+              "isSparse": false,
+              "isPartial": false,
+              "indexVersion": 2,
+              "direction": "forward",
+              "indexBounds": {
+                "categoriaId": [
+                  "[ObjectId('6b0e04c122f8768c6aba55ee'), ObjectId('6b0e04c122f8768c6aba55ee')]"
+                ],
+                "ativo": [
+                  "[true, true]"
+                ],
+                "createdAt": [
+                  "[MaxKey, MinKey]"
+                ],
+                "_id": [
+                  "[MaxKey, MinKey]"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "backup": {
+    "ferramenta": "mongodump version: 100.13.0",
+    "arquivoBytes": 1678,
+    "sha256": "d273d0d45b997f07a075eef9872f12aaf78f2868e391c88f85e6993856493668",
+    "dumpExitCode": 0,
+    "restoreExitCode": 0,
+    "colecoes": [
+      {
+        "colecao": "products",
+        "origem": 17,
+        "destino": 17,
+        "documentosIdenticos": true,
+        "indicesIdenticos": true,
+        "indices": [
+          {
+            "v": 2,
+            "key": {
+              "_id": 1
+            },
+            "name": "_id_"
+          },
+          {
+            "v": 2,
+            "key": {
+              "categoriaId": 1,
+              "ativo": 1,
+              "createdAt": -1,
+              "_id": -1
+            },
+            "name": "categoriaId_1_ativo_1_createdAt_-1__id_-1",
+            "background": true
+          }
+        ]
+      },
+      {
+        "colecao": "categories",
+        "origem": 4,
+        "destino": 4,
+        "documentosIdenticos": true,
+        "indicesIdenticos": true,
+        "indices": [
+          {
+            "v": 2,
+            "key": {
+              "_id": 1
+            },
+            "name": "_id_"
+          },
+          {
+            "v": 2,
+            "key": {
+              "nome": 1
+            },
+            "name": "nome_1",
+            "background": true,
+            "unique": true
+          }
+        ]
+      }
+    ],
+    "logDump": "2026-11-30T20:22:24.873-0300\twriting avaliacao_nosql_dsm_p2.products to archive 'C:\\Users\\ealvgia\\study\\atividade_bd\\.tmp\\p2\\backup.archive.gz'\n2026-11-30T20:22:24.880-0300\twriting avaliacao_nosql_dsm_p2.categories to archive 'C:\\Users\\ealvgia\\study\\atividade_bd\\.tmp\\p2\\backup.archive.gz'\n2026-11-30T20:22:24.887-0300\tdone dumping avaliacao_nosql_dsm_p2.products (17 documents)\n2026-11-30T20:22:24.888-0300\tdone dumping avaliacao_nosql_dsm_p2.categories (4 documents)\n",
+    "logRestore": "2026-11-30T20:22:25.821-0300\tThe --db and --collection flags are deprecated for this use-case; please use --nsInclude instead, i.e. with --nsInclude=${DATABASE}.${COLLECTION}\n2026-11-30T20:22:25.839-0300\tpreparing collections to restore from\n2026-11-30T20:22:25.848-0300\treading metadata for avaliacao_nosql_dsm_p2_restore.categories from archive 'C:\\Users\\ealvgia\\study\\atividade_bd\\.tmp\\p2\\backup.archive.gz'\n2026-11-30T20:22:25.849-0300\treading metadata for avaliacao_nosql_dsm_p2_restore.products from archive 'C:\\Users\\ealvgia\\study\\atividade_bd\\.tmp\\p2\\backup.archive.gz'\n2026-11-30T20:22:25.883-0300\trestoring avaliacao_nosql_dsm_p2_restore.products from archive 'C:\\Users\\ealvgia\\study\\atividade_bd\\.tmp\\p2\\backup.archive.gz'\n2026-11-30T20:22:25.894-0300\tfinished restoring avaliacao_nosql_dsm_p2_restore.products (17 documents, 0 failures)\n2026-11-30T20:22:25.923-0300\trestoring avaliacao_nosql_dsm_p2_restore.categories from archive 'C:\\Users\\ealvgia\\study\\atividade_bd\\.tmp\\p2\\backup.archive.gz'\n2026-11-30T20:22:25.936-0300\tfinished restoring avaliacao_nosql_dsm_p2_restore.categories (4 documents, 0 failures)\n2026-11-30T20:22:25.937-0300\trestoring indexes for collection avaliacao_nosql_dsm_p2_restore.products from metadata\n2026-11-30T20:22:25.937-0300\tindex: &idx.IndexDocument{Options:primitive.M{\"background\":true, \"name\":\"categoriaId_1_ativo_1_createdAt_-1__id_-1\", \"v\":2}, Key:primitive.D{primitive.E{Key:\"categoriaId\", Value:1}, primitive.E{Key:\"ativo\", Value:1}, primitive.E{Key:\"createdAt\", Value:-1}, primitive.E{Key:\"_id\", Value:-1}}, PartialFilterExpression:primitive.D(nil)}\n2026-11-30T20:22:25.937-0300\trestoring indexes for collection avaliacao_nosql_dsm_p2_restore.categories from metadata\n2026-11-30T20:22:25.937-0300\tindex: &idx.IndexDocument{Options:primitive.M{\"background\":true, \"name\":\"nome_1\", \"unique\":true, \"v\":2}, Key:primitive.D{primitive.E{Key:\"nome\", Value:1}}, PartialFilterExpression:primitive.D(nil)}\n2026-11-30T20:22:26.066-0300\t21 document(s) restored successfully. 0 document(s) failed to restore.\n",
+    "metodo": "Dump lógico com a base de teste sem novas escritas; restauração em outro namespace."
+  }
+}

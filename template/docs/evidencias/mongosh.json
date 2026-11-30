@@ -1,0 +1,38 @@
+{
+  "executadoEm": "2026-11-30T23:27:56.138Z",
+  "ferramenta": "mongosh 2.5.0",
+  "consulta": {
+    "ativo": true,
+    "preco": {
+      "$gte": 100,
+      "$lte": 1000
+    }
+  },
+  "executionTimeMillis": 0,
+  "totalDocsExamined": 17,
+  "totalKeysExamined": 0,
+  "nReturned": 6,
+  "winningPlan": {
+    "stage": "COLLSCAN",
+    "filter": {
+      "$and": [
+        {
+          "ativo": {
+            "$eq": true
+          }
+        },
+        {
+          "preco": {
+            "$lte": 1000
+          }
+        },
+        {
+          "preco": {
+            "$gte": 100
+          }
+        }
+      ]
+    },
+    "direction": "forward"
+  }
+}
