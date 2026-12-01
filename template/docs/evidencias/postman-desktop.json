@@ -1,0 +1,39 @@
+{
+  "aplicativo": "Postman Desktop",
+  "versao": "12.14.3",
+  "colecao": "P2 - Catálogo MongoDB - Gianluca Alves",
+  "executadoEmLocal": "2026-11-30 21:07:42 America/Sao_Paulo",
+  "requisicoes": 20,
+  "verificacoes": 27,
+  "aprovadas": 27,
+  "falhas": 0,
+  "erros": 0,
+  "duracaoMs": 5306,
+  "observacao": "Detalhes de POST e PATCH registrados em uma repetição manual; produto desativado antes da captura do aggregation.",
+  "capturas": [
+    {
+      "arquivo": "01-colecao-executada.png",
+      "legenda": "Figura 1 - Coleção executada no Postman: 27 verificações aprovadas, zero falhas e zero erros.",
+      "capturadoEm": "2026-12-01T00:07:59.764Z",
+      "sha256": "bbc726de7573f06dac7afe188581f130fe8dd135398b73ab96766131e7b448c0"
+    },
+    {
+      "arquivo": "02-criacao-produto.png",
+      "legenda": "Figura 2 - POST de produto: HTTP 201, estoque 10, identificador e timestamps retornados.",
+      "capturadoEm": "2026-12-01T00:13:25.147Z",
+      "sha256": "03370e5f81c790be36b938fba2332f94d19358554e18dfef02e96c72b3a6cb9e"
+    },
+    {
+      "arquivo": "03-atualizacao-estoque.png",
+      "legenda": "Figura 3 - PATCH com $set e $inc: HTTP 200, preço 950 e estoque reduzido para 8.",
+      "capturadoEm": "2026-12-01T00:14:12.036Z",
+      "sha256": "4cf77b7b24621bcb06a4534252d2c023ee53e671354dfccefd77a3e42a8e2647"
+    },
+    {
+      "arquivo": "04-relatorio-categorias.png",
+      "legenda": "Figura 4 - GET do relatório: HTTP 200, quatro categorias e valores de estoque conferidos.",
+      "capturadoEm": "2026-12-01T00:15:25.930Z",
+      "sha256": "9990e504fff8bf2bc959e7d52fd93e9095fc97a4eceb73b1b748bd9246f8c11d"
+    }
+  ]
+}

@@ -119,3 +119,17 @@ Foram comparados os documentos completos das duas coleções, ordenados por _id 
 A compilação TypeScript, os 17 testes unitários e a análise estática passaram. Os testes HTTP executaram 61 requisições contra o servidor iniciado, verificando respostas e valores persistidos. Foram incluídos casos válidos, IDs inexistentes, preço negativo, estoque fracionário, injeção por parâmetros, regex literal e concorrência.
 
 O arquivo template/docs/EVIDENCIAS.md reúne os resultados pedidos. As requisições e respostas reais estão em template/docs/evidencias/http.json, como evidência equivalente à coleção admitida na atividade. O script template/scripts/verificar-api.ts permite repetir o roteiro em uma base de demonstração. As estatísticas do mongosh estão em template/docs/evidencias/mongosh.json, e a comparação de planos e restauração em banco.json. Os IDs e horários são os da execução local; uma nova carga gera outros IDs.
+
+## 9. Evidências visuais no Postman
+
+A coleção COLECAO-POSTMAN.json foi importada e executada no Postman Desktop 12.14.3 em 30/11/2026, às 21h07. Foram executadas 20 requisições, com 27 verificações aprovadas, nenhuma falha e nenhum erro. A execução pelo Newman também passou nas mesmas 27 verificações.
+
+As telas de criação e atualização mostram uma repetição manual das requisições da coleção. O produto criado foi desativado antes da captura do relatório, mantendo os totais das quatro categorias. Os registros de explain e restauração apresentados anteriormente correspondem à primeira execução do laboratório, antes destas verificações complementares.
+
+![Figura 1 - Coleção executada no Postman: 27 verificações aprovadas, zero falhas e zero erros.](template/docs/evidencias/postman/01-colecao-executada.png)
+
+![Figura 2 - POST de produto: HTTP 201, estoque 10, identificador e timestamps retornados.](template/docs/evidencias/postman/02-criacao-produto.png)
+
+![Figura 3 - PATCH com $set e $inc: HTTP 200, preço 950 e estoque reduzido para 8.](template/docs/evidencias/postman/03-atualizacao-estoque.png)
+
+![Figura 4 - GET do relatório: HTTP 200, quatro categorias e valores de estoque conferidos.](template/docs/evidencias/postman/04-relatorio-categorias.png)

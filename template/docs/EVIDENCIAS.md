@@ -65,3 +65,7 @@ Sem novas escritas durante o dump. Origem e destino distintos, ambos de teste. C
 ## Coleção Postman
 
 A coleção COLECAO-POSTMAN.json contém 20 requisições em ordem, incluindo CRUD, filtros, paginação, relatório e casos inválidos. Foi executada com o Newman, executor da coleção Postman: 20 requisições e 27 verificações aprovadas, sem falhas. O registro dessa execução complementar está em evidencias/postman-execucao.json. A coleção cria e desativa seu próprio produto de demonstração; os registros anteriores de explain e restauração correspondem à primeira execução, antes deste teste complementar.
+
+## Prints do Postman
+
+Coleção importada e executada no Postman Desktop 12.14.3 às 21h07 de 30/11/2026: 20 requisições, 27 verificações aprovadas, zero falhas e zero erros. As quatro capturas em evidencias/postman/ mostram o resumo da execução, o POST 201, o PATCH 200 com estoque 8 e o GET 200 do relatório por categoria. Estão incorporadas à seção 9 do relatório PDF. Metadados e hashes: evidencias/postman-desktop.json.
